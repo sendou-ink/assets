@@ -15,6 +15,7 @@ assets/
   sounds/        UI / notification sounds (.wav)
   svg/           icons (.svg)
 
+brand/               the sendou.ink logo in every variant (.svg/.png)
 planner-maps.js      script that renames raw map exports into the naming scheme
 planner-maps-yaga.js variant of the above for a different input layout
 homemade.json            metadata for community-made badges (see below)
